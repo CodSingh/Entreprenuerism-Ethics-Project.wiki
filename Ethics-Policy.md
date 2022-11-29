@@ -1,4 +1,5 @@
 3.A. Core items in ethics policy
+
 ● Being socially beneficial - with the potential advancement of AI technology, there will also be
 an enormous range of benefits that could exceed potential downsides or risks and for our
 SmartPet, this would mean it will be socially beneficial in the healthcare sector and welfare
