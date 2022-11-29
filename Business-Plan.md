@@ -35,6 +35,7 @@ give away SmartCollars. This would help SmartPet to gain publicity and gain
 new customers and consumers.
 
 1.D: Team Biographies
+
 ![Screenshot 2022-11-29 103254](https://user-images.githubusercontent.com/94649389/204616166-09a184dd-f712-4b25-b84c-789a38ff958e.jpg)
 Brooklyn Dressel is the CEO of SmartPet. She is currently
 working on getting her Bachelor's Degree in Computer Science at
