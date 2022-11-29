@@ -1,29 +1,36 @@
-3. Core items in ethics policy
+3.A. Core items in ethics policy
 ● Being socially beneficial - with the potential advancement of AI technology, there will also be
 an enormous range of benefits that could exceed potential downsides or risks and for our
 SmartPet, this would mean it will be socially beneficial in the healthcare sector and welfare
 for pets.
+
 ● Be built and tested for safety - SmartPet should be safe for all pets when worn and should
 meet all basic guidelines for safety product-wise.
+
 ● Committing to deeper interdisciplinarity in our implementation - I think that SmartPet will be
 drawing deeper commitment to studies from several fields such as biology, veterinary,
 psychology and many other distinct areas and will be properly citing those studies as well.
+
 ● Ensuring good management for SmartPet, including effective procedures for the promotion
 of quality and reduction of risk.
+
 ● Incorporating privacy design principles - SmartPet will put in place privacy policies so that
 our architecture will be safeguarded and only provide appropriate control over use of data
 with notice and consent.
+
 ● Honoring confidentiality - As professionals in this organization, SmartPet should protect
 confidentiality at all times unless there is evidence of the violation of law in which the
 contents of the information should be disclosed to the appropriate authorities only.
+
 ● Restricting access to systems and data - SmartPet has to ensure that the product’s private
 data and information is unauthorized to the public and only accessible to appropriate parties
 under exceptional circumstances only.
+
 ● Managing personnel and resources to enhance the quality of work life - SmartPet ensures
 that the welfare of all personnel is good and all safety requirements in the workplace are met
 including the pets that will be helping out with beta equipment tests.
 
-3. Ethics Board
+3.B. Ethics Board
 
 ● Davide Rossi, Co-Founder & CEO of FitBark would be in the list of people that SmartPet
 would like on our board as a product with the same functionalities and overall build to
